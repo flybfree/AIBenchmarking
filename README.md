@@ -285,3 +285,7 @@ does not trip them.
   hardware and skew timings; requests **within** an endpoint honor `concurrency`.
 - The HTML report is fully self-contained (inline CSS + SVG), so it opens
   offline on any machine on the network.
+
+## License
+
+The [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE) license (`LicenseRef-MITNC-1.0`) applies only to original copyrightable material that flybfree owns or has authority to license. Third-party material, public-domain material, existing third-party license terms, attribution notices, and previously granted rights remain unaffected.
